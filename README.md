@@ -79,6 +79,7 @@ Faster setup, real-time what-if exploration, or field prediction from past CAE d
 - [Luminary](https://luminary.ai/) — Physics AI platform (formerly Luminary Cloud) for training and deploying "Large Physics Models" that predict flow, structures, and heat in under a second. Tags: `Commercial`
 - [Synera](https://www.synera.io/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) — Agentic engineering platform: AI agents that automate design–simulate–iterate workflows across existing CAD/CAE tools (building simulation agents with NVIDIA, 2026). Tags: `Commercial`
 - [SimScale](https://www.simscale.com/) — Cloud FEA/CFD/thermal with AI-assisted setup and collaboration. Tags: `Commercial`
+- [MatterSeek](https://www.yuyaomatterseek.net/) — It supports both the forward and the inverse design workflow. Tags: `Commercial`
 
 ## Physics-ML, PINNs & Open Frameworks
 
