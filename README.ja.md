@@ -79,6 +79,7 @@ MCAD内（または隣接）でモデリングを加速する自然言語アシ�
 - [Luminary](https://luminary.ai/) — 「Large Physics Models」を学習・展開するPhysics AIプラットフォーム（旧Luminary Cloud）。流れ・構造・熱を1秒未満で予測。Tags: `Commercial`
 - [Synera](https://www.synera.io/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) — エージェント型エンジニアリング基盤。既存のCAD/CAEツールをまたいで設計→解析→反復のワークフローをAIエージェントで自動化（2026年にNVIDIAとシミュレーションエージェントを開発）。Tags: `Commercial`
 - [SimScale](https://www.simscale.com/) — AI支援セットアップ付きクラウドFEA/CFD/熱解析。Tags: `Commercial`
+- [MatterSeek](https://www.yuyaomatterseek.net/) — It supports both the forward and the inverse design workflow. Tags: `Commercial`
 
 ## Physics-ML、PINNs & オープンフレームワーク
 
