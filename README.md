@@ -53,6 +53,7 @@ Natural-language assistants and text-to-CAD that accelerate modeling inside (or 
 - [Leo AI](https://www.getleo.ai/) — Spec/sketch → assemblies plus shape-based part search across your vault. Tags: `Commercial`
 - [Adam](https://adam.new/) — AI CAD copilot for hardware teams (YC): ask in Slack or email and get model edits on a branch, BOMs, drawings, and supplier quotes across Onshape, Fusion, and SOLIDWORKS. Tags: `Commercial`
 - [Backflip AI](https://www.backflip.ai/) — Scan-to-CAD copilot: a foundation model turns 3D scans, STL and other meshes into editable parametric CAD with feature trees, plus multimodal (text/photo) part search; Autodesk Fusion add-in and STEP-exporting web app (launched Aug 2026). Tags: `Commercial`
+- [CAD2Drawing](https://cad2drawing.com/) — Browser app: dimensioned 2D drawings from STEP models (views, sections, hole callouts, ISO or ASME; PDF, DXF, SVG), 3D models (STEP, STL) from 2D drawings or photos with each view and printed dimension checked, and text-to-CAD; results are drafts for an engineer to check. Tags: `Commercial`
 - [CATIA / 3DEXPERIENCE](https://www.3ds.com/products/catia) — Dassault AI for geometry assistance and platform knowledge workflows. Tags: `Commercial`
 - [Siemens NX AI](https://www.siemens.com/en-us/products/designcenter/cad-software/ai/) — Command prediction, performance predictors, and generative/topology workflows in NX (now part of Siemens Designcenter). Tags: `Commercial`
 
