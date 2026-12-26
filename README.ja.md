@@ -53,6 +53,7 @@ MCAD内（または隣接）でモデリングを加速する自然言語アシ�
 - [Leo AI](https://www.getleo.ai/) — 仕様/スケッチからのアセンブリ生成と、ボルト内の形状ベース部品検索。Tags: `Commercial`
 - [Adam](https://adam.new/) — ハードウェアチーム向けAI CADコパイロット（YC）。SlackやメールでOnshape、Fusion、SOLIDWORKSの作業を依頼すると、ブランチ上のモデル編集、BOM、図面、サプライヤー見積を返す。Tags: `Commercial`
 - [Backflip AI](https://www.backflip.ai/) — スキャンからCADへのコパイロット。基盤モデルが3Dスキャン、STLなどのメッシュをフィーチャーツリー付きの編集可能なパラメトリックCADに変換し、テキスト/写真による部品検索も備える。Autodesk FusionアドインとSTEP出力のWebアプリ（2026年8月リリース）。Tags: `Commercial`
+- [CAD2Drawing](https://cad2drawing.com/) — ブラウザアプリ。STEPモデルから寸法入りの2D図面（投影図、断面図、穴の引出し指示、ISOまたはASME、PDF/DXF/SVG）を作成し、2D図面や写真から3Dモデル（STEP、STL）を作成して各投影図と記載寸法を照合、テキストからのCAD生成にも対応。結果はエンジニアが確認する下書き。Tags: `Commercial`
 - [CATIA / 3DEXPERIENCE](https://www.3ds.com/products/catia) — ジオメトリ支援とプラットフォーム知識ワークフロー向けDassault AI。Tags: `Commercial`
 - [Siemens NX AI](https://www.siemens.com/en-us/products/designcenter/cad-software/ai/) — NXのコマンド予測、性能予測、ジェネレーティブ/トポロジー（現在はSiemens Designcenterの一部）。Tags: `Commercial`
 
