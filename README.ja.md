@@ -54,6 +54,8 @@ MCAD内（または隣接）でモデリングを加速する自然言語アシ�
 - [Adam](https://adam.new/) — ハードウェアチーム向けAI CADコパイロット（YC）。SlackやメールでOnshape、Fusion、SOLIDWORKSの作業を依頼すると、ブランチ上のモデル編集、BOM、図面、サプライヤー見積を返す。Tags: `Commercial`
 - [Backflip AI](https://www.backflip.ai/) — スキャンからCADへのコパイロット。基盤モデルが3Dスキャン、STLなどのメッシュをフィーチャーツリー付きの編集可能なパラメトリックCADに変換し、テキスト/写真による部品検索も備える。Autodesk FusionアドインとSTEP出力のWebアプリ（2026年8月リリース）。Tags: `Commercial`
 - [CAD2Drawing](https://cad2drawing.com/) — ブラウザアプリ。STEPモデルから寸法入りの2D図面（投影図、断面図、穴の引出し指示、ISOまたはASME、PDF/DXF/SVG）を作成し、2D図面や写真から3Dモデル（STEP、STL）を作成して各投影図と記載寸法を照合、テキストからのCAD生成にも対応。結果はエンジニアが確認する下書き。Tags: `Commercial`
+- [LexiCAD](https://lexicad.com/) ![](https://shvyac.github.io/b/new.svg) — Text-to-CADエージェント。確認の質問をしたうえでパラメトリックな部品/アセンブリ（2D図面も）を生成し、STEP、STL、3MF、DXFで出力（2026年11月公開）。Tags: `Commercial`
+- [HappyCAD](https://www.happycad.ai/) ![](https://shvyac.github.io/b/new.svg) — 2D図面出力に対応したText-to-CADエージェント。公開時点では招待制（2026年11月）。Tags: `Commercial`
 - [CATIA / 3DEXPERIENCE](https://www.3ds.com/products/catia) — ジオメトリ支援とプラットフォーム知識ワークフロー向けDassault AI。Tags: `Commercial`
 - [Siemens NX AI](https://www.siemens.com/en-us/products/designcenter/cad-software/ai/) — NXのコマンド予測、性能予測、ジェネレーティブ/トポロジー（現在はSiemens Designcenterの一部）。Tags: `Commercial`
 
@@ -80,6 +82,7 @@ MCAD内（または隣接）でモデリングを加速する自然言語アシ�
 - [PhysicsX](https://www.physicsx.ai/) — シミュレーション、Physics AI、データを統合したAIネイティブなエンジニアリング基盤。設計・製造・運用をカバー。Tags: `Commercial`
 - [Luminary](https://luminary.ai/) — 「Large Physics Models」を学習・展開するPhysics AIプラットフォーム（旧Luminary Cloud）。流れ・構造・熱を1秒未満で予測。Tags: `Commercial`
 - [Synera](https://www.synera.io/) — エージェント型エンジニアリング基盤。既存のCAD/CAEツールをまたいで設計→解析→反復のワークフローをAIエージェントで自動化（2026年にNVIDIAとシミュレーションエージェントを開発）。Tags: `Commercial`
+- [Xccelerate AI Pearl AI](https://xccelerate.ai/) ![](https://shvyac.github.io/b/new.svg) — 自社のソルバー結果（LS-DYNAなど）から非線形の衝突・プレス成形・落下・衝撃の結果を学習し、新設計の全体場を予測する物理強化AI。2026年12月にステルス解除、製品は一般提供前。Tags: `Commercial`
 - [SimScale](https://www.simscale.com/) — AI支援セットアップ付きクラウドFEA/CFD/熱解析。Tags: `Commercial`
 
 ## Physics-ML、PINNs & オープンフレームワーク
@@ -123,15 +126,19 @@ CAD/CAEアプリと対話するエージェント向けの短いポインタ。�
 - [text-to-cad](https://github.com/earthtojake/text-to-cad) ![](https://shvyac.github.io/b/earthtojake/text-to-cad.svg) — AIコーディングエージェントにCAD機能（STEP/STL出力）を与えるオープンソースのツールキット。2026年10月にGitHubでトレンド入り。Tags: `OSS`
 - [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp) ![](https://shvyac.github.io/b/neka-nat/freecad-mcp.svg) — ClaudeなどのAIクライアントからFreeCADモデルを作成・編集できるMCPサーバー（部品ライブラリ、スクリーンショット、Python実行）。Tags: `OSS`
 - [build123d-mcp](https://github.com/pzfreo/build123d-mcp) ![](https://shvyac.github.io/b/pzfreo/build123d-mcp.svg) — PythonのCADライブラリbuild123dをラップしたMCPサーバー。エージェントが3Dモデルを対話的に作成・確認・エクスポートできる。Tags: `OSS`
-- [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/wzyn20051216/solidworks-automation-skill.svg) — エージェント駆動のデスクトップCAD自動化向けAIスキル + MCPツールキット（SOLIDWORKS、AutoCAD）。COM API経由で部品、アセンブリ、図面、DXFチェックを実行。 Tags: `OSS`
-- [SolidworksMCP-TS](https://github.com/vespo92/SolidworksMCP-TS) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/vespo92/SolidworksMCP-TS.svg) — SOLIDWORKS向けTypeScript製MCPサーバー。AIクライアントからCOM API経由でフィーチャー、マクロ、図面を作成。 Tags: `OSS`
-- [onshape-mcp](https://github.com/hedless/onshape-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/hedless/onshape-mcp.svg) — Onshape向けMCPサーバー。AIクライアントからPart Studioのフィーチャー、変数、シェーディングビューのスクリーンショットを操作。 Tags: `OSS`
-- [fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/faust-machines/fusion360-mcp-server.svg) — AIクライアントをAutodesk Fusionのアドイン経由でCADセッションに接続するMCPサーバー。 Tags: `OSS`
+- [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) ![](https://shvyac.github.io/b/wzyn20051216/solidworks-automation-skill.svg) — エージェント駆動のデスクトップCAD自動化向けAIスキル + MCPツールキット（SOLIDWORKS、AutoCAD）。COM API経由で部品、アセンブリ、図面、DXFチェックを実行。 Tags: `OSS`
+- [SolidworksMCP-TS](https://github.com/vespo92/SolidworksMCP-TS) ![](https://shvyac.github.io/b/vespo92/SolidworksMCP-TS.svg) — SOLIDWORKS向けTypeScript製MCPサーバー。AIクライアントからCOM API経由でフィーチャー、マクロ、図面を作成。 Tags: `OSS`
+- [onshape-mcp](https://github.com/hedless/onshape-mcp) ![](https://shvyac.github.io/b/hedless/onshape-mcp.svg) — Onshape向けMCPサーバー。AIクライアントからPart Studioのフィーチャー、変数、シェーディングビューのスクリーンショットを操作。 Tags: `OSS`
+- [fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server) ![](https://shvyac.github.io/b/faust-machines/fusion360-mcp-server.svg) — AIクライアントをAutodesk Fusionのアドイン経由でCADセッションに接続するMCPサーバー。 Tags: `OSS`
 - [CADground](https://github.com/flatlogic/cadground) ![](https://shvyac.github.io/b/flatlogic/cadground.svg) — AIエージェントがスキャンを確認・計測し、編集可能なCAD形状を再構築してSTEPにエクスポートするためのMCPサーバーとローカル3Dワークスペース。Tags: `OSS`
+- [cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/armpro24-blip/cad-cae-copilot.svg) — プロンプトからパラメトリック部品を設計（build123d / OpenCASCADE）し、アセンブリの干渉確認、図面生成、CalculiXによるFEAを行うローカルMCPサーバー（STEP、DXF、FreeCAD対応）。Tags: `OSS`
+- [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/emirmrkaljevic/mesh2cad.svg) — STL/OBJ/PLYメッシュを、プリミティブのフィッティングにより編集可能なCAD（STEP、パラメトリックなCadQuery / OpenSCAD / FreeCAD）へ変換するCLI + MCPサーバー。Tags: `OSS`
+- [form-studio](https://github.com/kaizensx/form-studio) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/kaizensx/form-studio.svg) — オープンソースのAI CADスタジオ（デスクトップアプリ + MCPサーバー）。エージェントがOpenCASCADE上のbuild123dで編集可能なパラメトリックCADを作り、ソリッドで検証してSTEPで出力。Tags: `OSS`
 
 ## 関連Awesomeリスト
 
 - [awesome-ai-cae](https://github.com/kimimgo/awesome-ai-cae) ![](https://shvyac.github.io/b/kimimgo/awesome-ai-cae.svg) — AI呼び出し可能なCAE/CADツールとエージェントレディネス。Tags: `OSS`
+- [awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mlightcad/awesome-cad-agent.svg) — CAD向けのオープンソースMCPサーバー、AIエージェント、エージェントスキル、ハーネスプラグインのリスト。Tags: `OSS`
 - [awesome-cad-cam-cae](https://github.com/shvyac/awesome-cad-cam-cae) ![](https://shvyac.github.io/b/shvyac/awesome-cad-cam-cae.svg) — CAD/CAEアプリ、カーネル、FEA/CFD、トポロジー最適化。Tags: `OSS`
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![](https://shvyac.github.io/b/shvyac/awesome-open-source-solvers.svg) — オープンなFEM/CFD/MBD/粒子ソルバーと科学計算スタック。Tags: `OSS`
 - [Awesome-Physical-Engineering-AI](https://github.com/010zx00x1/Awesome-Physical-Engineering-AI) ![](https://shvyac.github.io/b/010zx00x1/Awesome-Physical-Engineering-AI.svg) — ハードウェアエンジニアリング向けAI（CAD、シミュレーション、製造）。Tags: `OSS`
