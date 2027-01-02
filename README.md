@@ -134,6 +134,7 @@ Brief pointers for agents that talk to CAD/CAE apps. This list stays **ME-workfl
 - [cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/armpro24-blip/cad-cae-copilot.svg) — Local MCP server to design parametric parts from a prompt (build123d / OpenCASCADE), check assemblies for interference, generate drawings and run FEA with CalculiX (STEP, DXF, FreeCAD). Tags: `OSS`
 - [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/emirmrkaljevic/mesh2cad.svg) — CLI + MCP server that converts STL/OBJ/PLY meshes into editable CAD (STEP, parametric CadQuery / OpenSCAD / FreeCAD) with primitive fitting. Tags: `OSS`
 - [form-studio](https://github.com/kaizensx/form-studio) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/kaizensx/form-studio.svg) — Open-source AI CAD studio (desktop app + MCP server): an agent builds editable parametric CAD in build123d on OpenCASCADE, checked on the solid, with STEP export. Tags: `OSS`
+- [Arc](https://github.com/Archee-Studio/arc) ![](https://shvyac.github.io/b/Archee-Studio/arc.svg) — Text language for mechanical parts with a CLI and a built-in MCP server: an agent writes the part, and the compiler checks units, fits and rules and writes drawings and STEP (early stage). Tags: `OSS`
 
 ## Related Awesome Lists
 
