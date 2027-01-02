@@ -134,6 +134,7 @@ CAD/CAEアプリと対話するエージェント向けの短いポインタ。�
 - [cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/armpro24-blip/cad-cae-copilot.svg) — プロンプトからパラメトリック部品を設計（build123d / OpenCASCADE）し、アセンブリの干渉確認、図面生成、CalculiXによるFEAを行うローカルMCPサーバー（STEP、DXF、FreeCAD対応）。Tags: `OSS`
 - [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/emirmrkaljevic/mesh2cad.svg) — STL/OBJ/PLYメッシュを、プリミティブのフィッティングにより編集可能なCAD（STEP、パラメトリックなCadQuery / OpenSCAD / FreeCAD）へ変換するCLI + MCPサーバー。Tags: `OSS`
 - [form-studio](https://github.com/kaizensx/form-studio) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/kaizensx/form-studio.svg) — オープンソースのAI CADスタジオ（デスクトップアプリ + MCPサーバー）。エージェントがOpenCASCADE上のbuild123dで編集可能なパラメトリックCADを作り、ソリッドで検証してSTEPで出力。Tags: `OSS`
+- [Arc](https://github.com/Archee-Studio/arc) ![](https://shvyac.github.io/b/Archee-Studio/arc.svg) — 機械部品を記述するテキスト言語。CLI と内蔵 MCP サーバー付き。エージェントが部品を書き、コンパイラが単位・はめあい・ルールを検査して図面と STEP を出力する（初期段階）。Tags: `OSS`
 
 ## 関連Awesomeリスト
 
